@@ -1141,7 +1141,7 @@
     /**
      * Construye el enlace con payload enriquecido para WhatsApp
      */
-    generateWhatsAppUrl(userName = '', phone = '525585327421') {
+    generateWhatsAppUrl(userName = '', phone = '5215585327421') {
       if (!this.calculatedResult) {
         this.calculateResults();
       }

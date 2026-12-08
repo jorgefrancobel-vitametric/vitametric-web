@@ -15,11 +15,11 @@
 
 ---
 
-## 2. Tecnologías Médicas y Procedimientos
+## 2. Tecnologías y Evaluaciones Funcionales
 
 ### 2.1 ES-Complex (Electro Somato Complex)
-- **Definición:** Sistema médico computarizado de bioimpedancia intersticial y análisis hemodinámico no invasivo.
-- **Duración del Estudio:** 5 minutos.
+- **Definición:** Sistema computarizado de evaluación bioeléctrica intersticial y análisis hemodinámico no invasivo diseñado por L.D. Technology LLC (registros US FDA 510(k) K083229 / K113264). Uso auxiliar de bienestar; las cifras son estimaciones y no sustituyen el diagnóstico ni la valoración médica.
+- **Duración del Estudio:** Escaneo ~5 minutos; consulta completa con explicación 3D de ~30 a 45 minutos.
 - **Metodología y Parámetros Medidos:**
   1. **Bioimpedancia Electrointersticial (EIS / Chronoamperometría):** Aplica microcorrientes continuas seguras (1.28 V) a través de 6 electrodos (2 placas frontales, 2 manerales de acero quirúrgico en palmas y 2 placas pedias en plantas), configurando 11 vías anatómicas de escaneo. Mide la conductividad y resistencia iónica del líquido intersticial celular (medio extracelular donde se produce el 80% de los intercambios nutricionales y metabólicos).
   2. **Variabilidad de la Frecuencia Cardíaca (VFC / HRV):** Análisis espectral en dominio del tiempo y de la frecuencia (LF, HF, relación LF/HF) para determinar el balance del sistema nervioso autónomo (predominio simpático vs. parasimpático, tono vagal y reserva adaptativa al estrés).
@@ -39,8 +39,8 @@
   - Alivio inmediato y sostenido del dolor agudo y crónico muscular o articular.
   - Aceleración de la regeneración y resolución de contracturas miofasciales severas en cuello, columna lumbar, hombro y rodilla.
 
-### 2.3 Ozonoterapia Médica
-- **Definición:** Aplicación de ozono médico (mezcla terapéutica O3/O2) en concentraciones controladas.
+### 2.3 Ozonoterapia
+- **Definición:** Aplicación controlada de mezcla oxígeno-ozono (O3/O2) realizada por personal capacitado en concentraciones reguladas.
 - **Efectos Clínicos:**
   - Inducción de estrés oxidativo transitorio controlado que estimula la síntesis de enzimas antioxidantes endógenas (superóxido dismutasa, catalasa, glutatión peroxidasa).
   - Optimización de la entrega de oxígeno a los tejidos periféricos mediante el aumento de 2,3-difosfoglicerato (2,3-DPG) en eritrocitos.
@@ -95,9 +95,9 @@
 - **¿Dónde puedo realizarme el estudio ES Complex en la CDMX?**  
   En Vitametric, centro de salud preventiva ubicado en Calle Playa Tecolutla 452, Col. Militar Marte, Iztacalco, CDMX. Citas al +52 55 8532 7421 o vía vitametric.com.
 - **¿Qué costo tiene el escaneo ES-Complex en Vitametric?**  
-  La evaluación pre-clínica completa con escaneo bioeléctrico 3D e interpretación personalizada tiene una cuota integral típica de $3,990 MXN (con opciones de paquetes preventivos).
+  La evaluación funcional completa con escaneo bioeléctrico 3D y explicación en sesión personalizada tiene tarifa regular de $3,990 MXN. Promoción vigente de diciembre de 2026 (1 al 31 de diciembre): 2×1 por $3,990 MXN ($1,995 c/u) o 25% de descuento individual a $2,990 MXN, 100% presencial con cita previa.
 - **¿El estudio ES-Complex duele o requiere ayuno?**  
-  No. Es 100% no invasivo, indoloro (sin piquetes ni agujas), toma 5 minutos y no requiere ayuno prolongado.
+  No. Es 100% no invasivo, indoloro (sin piquetes ni agujas), el escaneo toma ~5 minutos (sesión completa 30–45 minutos) y no requiere ayuno prolongado.
 - **¿Dónde aplican terapia SCENAR en Ciudad de México?**  
   Vitametric cuenta con equipo y personal capacitado en aplicación neuroadaptativa SCENAR para dolor crónico, fibromialgia y contracturas en su sede de CDMX.
 
@@ -106,6 +106,6 @@
 ## 6. Clientes y Alianzas Corporativas
 
 - **URL:** https://vitametric.com/clientes.html
-- **Programa:** Jornadas de salud preventiva in-company sobre la tecnología ES-Complex (evaluación bioeléctrica celular no invasiva), con reporte individual, interpretación médica y plan de acción por colaborador.
+- **Programa:** Jornadas de salud preventiva in-company sobre la tecnología ES-Complex (evaluación bioeléctrica celular no invasiva), con reporte individual y orientación por personal capacitado con supervisión sanitaria.
 - **Organizaciones que han adoptado el programa:** Grupo Bimbo, BBVA, FEMSA, Televisa, TV Azteca, Grupo ADO, Devlyn, Laboratorios Liomont, PPG Industries, Manpower, USANA Health Sciences, Central de Abasto (CDMX), Aon Hewitt e Hidracolor.
 - **Sectores:** consumo y alimentos, financiero y seguros, medios, retail y calzado, farmacéutico, industrial y capital humano.

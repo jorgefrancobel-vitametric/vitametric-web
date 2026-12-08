@@ -4,9 +4,9 @@
 
 ## Servicios Clínicos y Tecnologías
 
-- [Evaluación Bioeléctrica ES-Complex](https://vitametric.com/servicios/es-complex.html): Estudio funcional computarizado de 5 minutos, no invasivo y sin dolor. Analiza el medio interno a través de bioimpedancia electrointersticial de 11 vías, variabilidad de frecuencia cardíaca (VFC) y pletismografía fotométrica para evaluar rigidez arterial y balance neuroautónomo.
+- [Evaluación Bioeléctrica ES-Complex](https://vitametric.com/servicios/es-complex.html): Estudio funcional no invasivo e indoloro (escaneo ~5 min; consulta completa 30–45 min). Analiza el medio interno a través de bioimpedancia electrointersticial de 11 vías, variabilidad de frecuencia cardíaca (VFC) y pletismografía fotométrica para orientar sobre rigidez arterial y balance neuroautónomo. No diagnostica ni sustituye valoración médica.
 - [Terapia SCENAR](https://vitametric.com/servicios/scenar.html): Neurorregulación biointeractiva mediante impulsos neuroadaptativos no invasivos. Utilizado para la modulación del dolor agudo y crónico, contracturas musculares y aceleración de la autorregulación tisular.
-- [Ozonoterapia Médica](https://vitametric.com/servicios/ozonoterapia.html): Protocolos clínicos con mezcla de ozono médico para reactivar sistemas enzimáticos antioxidantes endógenos, oxigenación celular e inmunomodulación.
+- [Ozonoterapia](https://vitametric.com/servicios/ozonoterapia.html): Sesiones de oxigenación con mezcla controlada de oxígeno-ozono aplicadas por personal capacitado para favorecer sistemas enzimáticos antioxidantes endógenos, oxigenación celular e inmunomodulación.
 - [AtlasPROfilax®](https://vitametric.com/servicios/atlas-profilax.html): Método neuromuscular suizo no invasivo enfocado en la liberación de tensiones en la base de la columna cervical y postura corporal.
 - [Frecuencias de Rife](https://vitametric.com/servicios/rife.html): Terapia bioelectromagnética complementaria basada en frecuencias de resonancia celular.
 

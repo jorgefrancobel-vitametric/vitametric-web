@@ -143,7 +143,7 @@ function runCohortTests() {
   // -------------------------------------------------------------
   console.log('\n▶ Evaluando Generación de Payload WhatsApp...');
   const waUrl = t2.generateWhatsAppUrl('Jorge Franco');
-  assert(waUrl.startsWith('https://wa.me/525585327421?text='), 'URL base apunta al WhatsApp oficial de Vitametric');
+  assert(waUrl.startsWith('https://wa.me/5215585327421?text='), 'URL base apunta al WhatsApp oficial de Vitametric');
   assert(waUrl.includes('Jorge%20Franco'), 'Nombre del paciente embebido correctamente');
   // Verifica estructura, no un nombre literal: el assert anterior fijaba
   // 'Autónomo' y se rompió al sanear los nombres de eje. Los 5 ejes deben

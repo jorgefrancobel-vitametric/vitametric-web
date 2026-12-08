@@ -168,7 +168,7 @@ footer a { text-decoration: underline; text-underline-offset: 3px; }
 ${cards}
 </main>
 <footer>
-  <p>Vitametric · Playa Tecolutla 452, Iztacalco, CDMX · <a href="https://wa.me/525585327421">Reservar evaluación</a></p>
+  <p>Vitametric · Playa Tecolutla 452, Iztacalco, CDMX · <a href="https://wa.me/5215585327421">Reservar evaluación</a></p>
 </footer>
 </body>
 </html>
