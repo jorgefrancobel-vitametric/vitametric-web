@@ -2697,21 +2697,29 @@ li.theme-toggle-item { display: flex; align-items: center; }
   color: var(--c-heading);
   text-transform: uppercase;
   letter-spacing: 0.05em;
+  line-height: 1.35;
   margin-bottom: 1rem;
-  /* block y no flex: como contenedor flex, el texto anónimo del título no se
-     contrae por debajo de su min-content y desbordaba la columna en 1024px. */
-  display: block;
+  /* Grid de dos columnas: badge del icono + texto. Evita el desborde que
+     provocaba flex y alinea el icono con el bloque del título. */
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr);
+  align-items: center;
+  gap: 0.7rem;
   overflow-wrap: break-word;
 }
 
 .rizo-sidebar-block h3 svg {
-  width: 16px;
-  height: 16px;
+  width: 28px;
+  height: 28px;
+  padding: 4px;
+  box-sizing: border-box;
   stroke: var(--c-cyan);
   fill: none;
-  flex-shrink: 0;
-  vertical-align: -3px;
-  margin-right: 0.55rem;
+  background: rgba(0, 200, 255, 0.08);
+  border: 1px solid rgba(0, 200, 255, 0.16);
+  border-radius: 8px;
+  vertical-align: middle;
+  margin-right: 0;
 }
 
 .rizo-sidebar-block p,
