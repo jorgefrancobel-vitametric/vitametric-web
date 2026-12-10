@@ -1706,9 +1706,9 @@ li.theme-toggle-item { display: flex; align-items: center; }
   min-width: 0;
   width: 100%;
   display: grid;
-  /* minmax(0, 1fr) en lugar de 1fr: sin eso, el contenido min-content del
-     bloque (palabras largas) engorda la columna y el aside se sale del grid. */
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  /* Una sola columna: la sidebar ya vive en una columna estrecha del grid
+     principal; dividirla en dos rompía el texto en palabras. */
+  grid-template-columns: 1fr;
   gap: 1.5rem;
   align-items: start;
 }
@@ -1946,7 +1946,7 @@ li.theme-toggle-item { display: flex; align-items: center; }
 }
 @media (max-width: 900px) {
   .subpage-sidebar {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
   }
 }
 
@@ -2119,7 +2119,7 @@ li.theme-toggle-item { display: flex; align-items: center; }
   .subpage-feature-card p { font-size: 0.82rem; line-height: 1.5; }
 
   /* ── SUBPAGE SIDEBAR MOBILE ── */
-  .subpage-sidebar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+  .subpage-sidebar { grid-template-columns: 1fr; gap: 0.75rem; }
   .subpage-sidebar-card { padding: 1rem; }
   .subpage-sidebar-card h3 { font-size: 0.85rem; }
   .subpage-sidebar-card p, .subpage-sidebar-card li { font-size: 0.78rem; }
@@ -2701,7 +2701,7 @@ li.theme-toggle-item { display: flex; align-items: center; }
   /* block y no flex: como contenedor flex, el texto anónimo del título no se
      contrae por debajo de su min-content y desbordaba la columna en 1024px. */
   display: block;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 
 .rizo-sidebar-block h3 svg {
@@ -2719,7 +2719,7 @@ li.theme-toggle-item { display: flex; align-items: center; }
   font-size: var(--fs-sm);
   color: var(--c-muted);
   line-height: 1.6;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 
 .rizo-sidebar-block ul {
@@ -2741,6 +2741,62 @@ li.theme-toggle-item { display: flex; align-items: center; }
 .rizo-sidebar-block li strong {
   color: var(--c-text);
   font-weight: var(--fw-medium);
+}
+
+/* ── Sidebar cards: demarcación visual ── */
+.subpage-sidebar {
+  gap: 1.25rem;
+}
+
+.subpage-sidebar .rizo-sidebar-block {
+  margin-bottom: 0;
+  padding: 1.25rem;
+  background: rgba(0, 200, 255, 0.035);
+  border: 1px solid rgba(0, 200, 255, 0.16);
+  border-radius: var(--radius-md);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+.subpage-sidebar .rizo-sidebar-block h3 {
+  padding-bottom: 0.7rem;
+  margin-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(0, 200, 255, 0.14);
+}
+
+.subpage-sidebar .rizo-sidebar-block ul {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.subpage-sidebar .rizo-sidebar-block li {
+  display: block;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid rgba(0, 200, 255, 0.08);
+}
+
+.subpage-sidebar .rizo-sidebar-block li:last-child {
+  padding-bottom: 0;
+}
+
+.subpage-sidebar .rizo-sidebar-block li strong {
+  display: block;
+  margin-bottom: 0.15rem;
+  color: var(--c-cyan);
+  font-size: 0.72rem;
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+[data-theme="light"] .subpage-sidebar .rizo-sidebar-block {
+  background: var(--c-bg-surface);
+  border-color: var(--c-border);
+  box-shadow: var(--shadow-sm);
+}
+
+[data-theme="light"] .subpage-sidebar .rizo-sidebar-block h3,
+[data-theme="light"] .subpage-sidebar .rizo-sidebar-block li {
+  border-bottom-color: var(--c-border);
 }
 
 /* ── Benefits Hybrid: SVG check + micro-layout ── */
