@@ -130,7 +130,7 @@
             </div>
             <div>
               <h2>¿Cómo funciona el escaneo?</h2>
-              <p>Es un escaneo de unos 5 minutos. Te sientas, colocas las manos, los pies y la frente en unos electrodos, y el equipo registra señales eléctricas muy suaves que viajan por el líquido que rodea tus células. Con esa información arma un mapa de cómo están funcionando tus órganos y sistemas. No es un análisis de sangre ni un diagnóstico: es una foto funcional que te ayuda a ver tendencias y a platicar con tu médico con más contexto.</p>
+              <p>Es un escaneo de unos 5 minutos. Te sientas, colocas las manos, los pies y la frente en unos electrodos, y el equipo registra señales eléctricas muy suaves que viajan por el líquido que rodea tus células. Con esa información arma un mapa de cómo están funcionando tus órganos y sistemas. No es un análisis de sangre ni un diagnóstico: es una foto funcional que te ayuda a ver tendencias y a platicar con tu médico con más contexto. La sesión completa, con la explicación, dura entre 30 y 45 minutos.</p>
             </div>
           </div>
 
@@ -143,20 +143,24 @@
             
             <div class="subpage-feature-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem; margin-top: 1rem;">
               <div class="subpage-feature-card" style="padding: 1.5rem; background: rgba(0, 200, 255, 0.04); border: 1px solid rgba(0, 200, 255, 0.15); border-radius: var(--radius-md);">
-                <h3 style="color: var(--c-cyan); font-size: 1.15rem; margin-bottom: 0.6rem;">1. Tu equilibrio interno</h3>
-                <p>Cómo se comporta el líquido que rodea tus células. De ahí se estiman electrolitos, pH y función metabólica.</p>
+                <h3 style="color: var(--c-cyan); font-size: 1.15rem; margin-bottom: 0.6rem;">1. Tu equilibrio interno (EIS)</h3>
+                <p>Cómo se comporta el líquido que rodea tus células.</p>
+                <p style="font-size: 0.82rem; color: var(--c-muted); margin-top: 0.5rem;"><strong>Base técnica:</strong> bioimpedancia intersticial en 11 vías; estima electrolitos (Na+, K+, Ca++, Mg++), pH intersticial y función metabólica a partir de la conductividad.</p>
               </div>
               <div class="subpage-feature-card" style="padding: 1.5rem; background: rgba(0, 200, 255, 0.04); border: 1px solid rgba(0, 200, 255, 0.15); border-radius: var(--radius-md);">
-                <h3 style="color: var(--c-cyan); font-size: 1.15rem; margin-bottom: 0.6rem;">2. Tu sistema nervioso</h3>
-                <p>Cómo varía tu pulso. Eso ayuda a ver si tu cuerpo está en modo alerta o en modo recuperación.</p>
+                <h3 style="color: var(--c-cyan); font-size: 1.15rem; margin-bottom: 0.6rem;">2. Tu sistema nervioso (VFC)</h3>
+                <p>Cómo varía tu pulso y si tu cuerpo está en modo alerta o recuperación.</p>
+                <p style="font-size: 0.82rem; color: var(--c-muted); margin-top: 0.5rem;"><strong>Base técnica:</strong> variabilidad de la frecuencia cardíaca en dominios de tiempo y frecuencia; estima el balance entre el sistema simpático (alerta) y el parasimpático (recuperación).</p>
               </div>
               <div class="subpage-feature-card" style="padding: 1.5rem; background: rgba(0, 200, 255, 0.04); border: 1px solid rgba(0, 200, 255, 0.15); border-radius: var(--radius-md);">
-                <h3 style="color: var(--c-cyan); font-size: 1.15rem; margin-bottom: 0.6rem;">3. Tus arterias y tu oxigenación</h3>
-                <p>La forma de tu pulso y tu saturación de oxígeno. Sirve para estimar elasticidad arterial y riesgo cardiovascular temprano.</p>
+                <h3 style="color: var(--c-cyan); font-size: 1.15rem; margin-bottom: 0.6rem;">3. Tus arterias y tu oxigenación (PTG / SpO2)</h3>
+                <p>La forma de tu pulso y tu saturación de oxígeno.</p>
+                <p style="font-size: 0.82rem; color: var(--c-muted); margin-top: 0.5rem;"><strong>Base técnica:</strong> pletismografía y segunda derivada del pulso (PTG/SDPTG); estima elasticidad arterial, rigidez vascular y riesgo cardiovascular temprano. La oximetría mide la saturación de oxígeno (SpO2).</p>
               </div>
               <div class="subpage-feature-card" style="padding: 1.5rem; background: rgba(0, 200, 255, 0.04); border: 1px solid rgba(0, 200, 255, 0.15); border-radius: var(--radius-md);">
-                <h3 style="color: var(--c-cyan); font-size: 1.15rem; margin-bottom: 0.6rem;">4. Tu respuesta al estrés</h3>
-                <p>Patrones de estrés, fatiga y recuperación a partir de señales autonómicas. No mide hormonas en sangre.</p>
+                <h3 style="color: var(--c-cyan); font-size: 1.15rem; margin-bottom: 0.6rem;">4. Tu respuesta al estrés (neuroendocrino)</h3>
+                <p>Patrones de estrés, fatiga y recuperación.</p>
+                <p style="font-size: 0.82rem; color: var(--c-muted); margin-top: 0.5rem;"><strong>Base técnica:</strong> interpretación orientativa a partir de señales autonómicas y de conductividad. No mide serotonina, dopamina ni cortisol en sangre; no es un análisis neuroquímico.</p>
               </div>
             </div>
           </div>
@@ -233,19 +237,6 @@
                   'Tu navegador no reproduce vídeo HTML5.</video>';
               }
             </script>
-          </div>
-
-          <hr class="rizo-hairline">
-
-          <!-- Sección 5: Protocolo de Sesión -->
-          <div class="rizo-micro-section" style="margin-bottom: 2.75rem;">
-            <h2>¿Cómo es la sesión de evaluación?</h2>
-            <ol style="margin-left: 1.25rem; margin-bottom: 0; color: var(--c-text); line-height: 1.85;">
-              <li style="margin-bottom: 0.75rem;"><strong>Preparación (5 min):</strong> Te pedimos retirar objetos metálicos y colocas las palmas y las plantas en las placas.</li>
-              <li style="margin-bottom: 0.75rem;"><strong>Escaneo (3 a 5 min):</strong> El equipo envía señales muy suaves mientras estás relajado.</li>
-              <li style="margin-bottom: 0.75rem;"><strong>Procesamiento (inmediato):</strong> El software ordena y cruza las señales en segundos.</li>
-              <li><strong>Explicación (30 min):</strong> El personal capacitado te muestra el mapa en pantalla y arma contigo un plan de bienestar.</li>
-            </ol>
           </div>
 
           <!-- CTA inline -->
