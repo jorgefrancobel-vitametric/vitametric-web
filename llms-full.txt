@@ -17,7 +17,7 @@
 
 ## 2. Tecnologías y Evaluaciones Funcionales
 
-### 2.1 ES-Complex (Electro Somato Complex)
+### 2.1 ES-Complex (Electro Sensors Complex)
 - **Definición:** Sistema computarizado de evaluación bioeléctrica intersticial y análisis hemodinámico no invasivo diseñado por L.D. Technology LLC (registros US FDA 510(k) K083229 / K113264). Uso auxiliar de bienestar; las cifras son estimaciones y no sustituyen el diagnóstico ni la valoración médica.
 - **Duración del Estudio:** Escaneo ~5 minutos; consulta completa con explicación 3D de ~30 a 45 minutos.
 - **Metodología y Parámetros Medidos:**
